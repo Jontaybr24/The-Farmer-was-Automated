@@ -1,0 +1,1 @@
+leaderboard_run(Leaderboards.Hay, "lbPoly", 100000)
